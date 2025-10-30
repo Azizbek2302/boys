@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background: #fffaf3;
+  color: #333;
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.breadcrumbs {
+  padding: 15px 40px;
+  font-size: 14px;
+}
+.breadcrumbs a {
+  color: #666;
+  text-decoration: none;
+}
+.breadcrumbs span {
+  margin: 0 5px;
+  color: #aaa;
+}
+
+.about {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background:#FBF8EC;
+  padding: 30px;
+  border-radius: 10px;
+  margin-top: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-text h1 {
+  font-size: 36px;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+.about-text .intro {
+  font-weight: 600;
+  color: #f5530b;
+  max-width: 450px;
+}
+
+.team-img {
+  width: 450px;
+}
+
+.features {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 50px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.feature {
+  background: #FBF8EC;
+  border-radius: 12px;
+  padding: 20px;
+  flex: 1 1 30%;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.feature p {
+  color: #777;
+  font-size: 14px;
+}
+
+.feature h3 {
+  color: #222;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.icon {
+  width: 35px;
+  margin-top: 4px;
+}
+
+.thanks {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 50px;
+  background: #d9f7d5;
+  border-radius: 10px;
+  padding: 15px 20px;
+}
+
+.face {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin-right: 15px;
+}
+
+.eyes {
+  display: flex;
+  gap: 8px;
+}
+.eyes span {
+  width: 10px;
+  height: 10px;
+  background: #333;
+  border-radius: 50%;
+}
+
+.smile {
+  width: 30px;
+  height: 10px;
+  border-bottom: 3px solid #f5530b;
+  border-radius: 0 0 15px 15px;
+  margin-top: 2px;
+}
+
+.text p {
+  font-weight: 600;
+  color: #2e7c1a;
+}
